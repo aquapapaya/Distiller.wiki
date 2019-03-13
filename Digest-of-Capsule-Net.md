@@ -46,3 +46,7 @@ Note that, kernels are generally square — so we can pad it with more zeros
 
 After doing a convolution with the kernel, we get:
 ![](https://cdn-images-1.medium.com/max/1200/1*A44IfEqTIDxO1AS-T8tYLg.png)
+
+We use many and large kernels to consider edges of other angles or edges that are blurred.
+
+Luckily, we don’t have to hand-pick this collection of kernels. That is what **training** does.
