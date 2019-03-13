@@ -21,3 +21,4 @@ Capsule Networks show the ability to recognize the objects even from different p
 ### Convolution
 The goal is to extract some extremely basic features from the input image, like edges.
 ![](https://cdn-images-1.medium.com/max/1200/1*n41sCJbM5iCq2kRCDGnt7A.png)
+You might notice that they have a larger difference if the point is an edge:
