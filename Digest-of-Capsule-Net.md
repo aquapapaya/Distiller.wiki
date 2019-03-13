@@ -27,4 +27,13 @@ You might notice that they have a larger difference if the point is an edge:
 * 153 - 153 = 0
 * 255 - 255 = 0
 
-We went through each pixel in the image and replaced its value with the value of the difference.
+We went through each pixel in the image and replaced its value with the value of the difference. The resulting image should become all black except for the edges.
+
+A convolution is essentially doing the same thing, but it takes advantage of matrix math.
+
+A convolution is done by lining up a small “window.” We then slide the window across all the pixels in the image, multiplying each pixel by a set of weights and then adding up all the values that are in that window.
+
+This window is a matrix of weights, called a **kernel**.
+
+
+![](https://cdn-images-1.medium.com/max/1200/1*A44IfEqTIDxO1AS-T8tYLg.png)
