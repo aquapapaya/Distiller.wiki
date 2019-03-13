@@ -1,4 +1,4 @@
-# Drawback of CNN
+## Drawback of CNN
 You can think of a CNN like this:
 `if (2 eyes && 1 nose && 1 mouth) {
   It's a face!
@@ -13,3 +13,6 @@ Capsule Networks takes full advantage of spatial relationship:
 `if (2 adjacent eyes && nose under eyes && mouth under nose) {
   It's a face!
 }`
+
+## Advantage of Capsule Network
+Capsule Networks show the ability to recognize the objects even from different points of view.
