@@ -35,5 +35,14 @@ A convolution is done by lining up a small “window.” We then slide the windo
 
 This window is a matrix of weights, called a **kernel**.
 
+For the example of 141: (w1 * 255) + (w2 * 255) + (w3 * 114) = 141, we can use kernel = [1  0 -1] to get it.
 
+Note that, kernels are generally square — so we can pad it with more zeros to look like this:
+[
+  [0  0  0]
+  [1  0 -1]
+  [0  0  0]
+]
+
+After doing a convolution with the kernel, we get:
 ![](https://cdn-images-1.medium.com/max/1200/1*A44IfEqTIDxO1AS-T8tYLg.png)
