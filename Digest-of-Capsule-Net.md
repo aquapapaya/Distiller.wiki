@@ -50,6 +50,8 @@ After doing a convolution with the kernel, we get:
 We use many and large kernels to consider edges of other angles or edges that are blurred.
 
 Luckily, we don’t have to hand-pick this collection of kernels. That is what **training** does. The kernels all start off empty (or in a random state).
+
+In our CapsNet implementation, we use 256 kernels.
 ### ReLU (formally known as Rectified Linear Unit)
 An activation function adding a non-linearity. In code: `x = max(0, x)`
 
