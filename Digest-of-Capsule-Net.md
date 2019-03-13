@@ -51,7 +51,7 @@ We use many and large kernels to consider edges of other angles or edges that ar
 
 Luckily, we don’t have to hand-pick this collection of kernels. That is what **training** does. The kernels all start off empty (or in a random state).
 
-In our CapsNet implementation, we use 256 kernels, and the stride is 1.
+In our CapsNet implementation, we use 256 kernels (each size is 9 * 9), and the stride is 1. Because the size of input (MNIST) is 28 * 28 *1, the size of output is 20 * 20 * 256.
 ### ReLU (formally known as Rectified Linear Unit)
 An activation function adding a non-linearity. In code: `x = max(0, x)`
 
