@@ -22,3 +22,9 @@ Capsule Networks show the ability to recognize the objects even from different p
 The goal is to extract some extremely basic features from the input image, like edges.
 ![](https://cdn-images-1.medium.com/max/1200/1*n41sCJbM5iCq2kRCDGnt7A.png)
 You might notice that they have a larger difference if the point is an edge:
+* 255 - 114 = 141
+* 114 - 153 = -39
+* 153 - 153 = 0
+* 255 - 255 = 0
+
+We went through each pixel in the image and replaced its value with the value of the difference.
