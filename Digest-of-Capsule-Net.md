@@ -51,4 +51,6 @@ We use many and large kernels to consider edges of other angles or edges that ar
 
 Luckily, we don’t have to hand-pick this collection of kernels. That is what **training** does. The kernels all start off empty (or in a random state).
 ### ReLU (formally known as Rectified Linear Unit)
-An activation function. In code: `x = max(0, x)`
+An activation function adding a non-linearity. In code: `x = max(0, x)`
+
+We apply this function to all of the outputs of our convolutions.
