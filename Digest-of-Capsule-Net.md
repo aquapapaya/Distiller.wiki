@@ -16,3 +16,6 @@ Capsule Networks takes full advantage of spatial relationship:
 }`
 
 Capsule Networks show the ability to recognize the objects even from different points of view.
+
+## Architecture of Capsule Network
+### Convolution
