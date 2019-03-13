@@ -2,5 +2,8 @@ You can think of a CNN like this:
 `if (2 eyes && 1 nose && 1 mouth) {
   It's a face!
 }`
-
 CNN is easily fooled by images with features in the wrong place because the spatial relationship information of all these features is lost.
+
+CNN is also easily confused when viewing an image in a different orientation. One way to combat this is with excessive training of all possible angles.
+
+CNN can be susceptible to... embedding a secret pattern into an object to make it look like something else
