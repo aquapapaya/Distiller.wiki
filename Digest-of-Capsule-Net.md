@@ -9,10 +9,10 @@ CNN is also easily confused when viewing an image in a different orientation. On
 
 CNN can be susceptible to white box adversarial attack (embedding a secret pattern into an object to make it look like something else).
 
+## Advantage of Capsule Network
 Capsule Networks takes full advantage of spatial relationship:
 `if (2 adjacent eyes && nose under eyes && mouth under nose) {
   It's a face!
 }`
 
-## Advantage of Capsule Network
 Capsule Networks show the ability to recognize the objects even from different points of view.
