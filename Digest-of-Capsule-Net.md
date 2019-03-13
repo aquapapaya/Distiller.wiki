@@ -56,3 +56,4 @@ In our CapsNet implementation, we use 256 kernels (each size is 9 * 9), and the 
 An activation function adding a non-linearity. In code: `x = max(0, x)`
 
 We apply this function to all of the outputs of our convolutions.
+### PrimaryCaps
