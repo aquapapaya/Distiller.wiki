@@ -6,7 +6,7 @@ CNN is easily fooled by images with features in the wrong place because the spat
 
 CNN is also easily confused when viewing an image in a different orientation. One way to combat this is with excessive training of all possible angles.
 
-CNN can be susceptible to... embedding a secret pattern into an object to make it look like something else
+CNN can be susceptible to white box adversarial attack (embedding a secret pattern into an object to make it look like something else).
 
 Capsule Networks takes full advantage of spatial relationship:
 `if (2 adjacent eyes && nose under eyes && mouth under nose) {
