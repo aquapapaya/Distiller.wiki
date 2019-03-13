@@ -19,3 +19,4 @@ Capsule Networks show the ability to recognize the objects even from different p
 
 ## Architecture of Capsule Network
 ### Convolution
+The goal is to extract some extremely basic features from the input image, like edges.
